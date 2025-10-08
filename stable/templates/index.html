@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Multi-Cam Monitor</title>
+  <style>
+    body { display: flex; gap: 1rem; }
+    img { border: 2px solid #444; }
+  </style>
+</head>
+<body>
+  {% for idx in indices %}
+    <div>
+      <h3>Camera {{ idx }}</h3>
+      <img src="{{ url_for('video_feed', idx=idx) }}" width="480" />
+    </div>
+  {% endfor %}
+</body>
+</html>

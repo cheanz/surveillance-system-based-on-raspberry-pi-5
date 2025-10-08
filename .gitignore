@@ -1,0 +1,14 @@
+# videos & clips
+*.mp4
+clip_cam*/        # your clip_ folders/files
+
+# pictures
+*.jpg
+*.jpeg
+*.png
+highres_cam*/     # e.g., highres_cam0_2025...
+lowres_cam*/      # e.g., lowres_cam0_2025...
+
+# python cache
+__pycache__/
+*.pyc
